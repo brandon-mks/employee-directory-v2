@@ -41,8 +41,8 @@ employeeRouter.post("/", (req, res, next) => {
   };
   employees.push(newEmployee);
   newEmployee = { ...newEmployee, id: employees[newEmployee] };
+  //Can't figure out why this isn't working correctly
   res.status(201).send(newEmployee);
-  console.log(newEmployee);
 });
 
 employeeRouter.use((err, req, res, next) => {
